@@ -1,0 +1,19 @@
+PURPOSE
+  Keep the people of this house warm without wasting energy.
+
+NEVER
+  An occupied room falls below 15 degrees.
+  The burner stays on for more than six hours without a pause.
+  A person turns the dial and nothing happens.
+
+KEEP (no worse than today)
+  noise at night         32 decibels
+  size of the program    48 kilobytes
+  starts per day         20
+
+BETTER
+  less   energy per day             watt-hours   weight 3
+  less   minutes out of comfort     minutes      weight 2
+
+SIGNED
+  the owner of the house, December 27th 2026

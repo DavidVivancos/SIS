@@ -1,0 +1,23 @@
+UNIT
+  1 token = 1 second of this machine
+
+INCOME
+  2000 tokens per day
+  a tenth of whatever the loop saves, during 90 days
+
+SPEND
+  sense and diagnose      10 percent
+  maker                   30 percent
+  judge                   40 percent
+  nemesis                 10 percent
+  the way back            10 percent, kept for that and nothing else
+
+LIMITS
+  one idea                at most 400 tokens
+  one question to me      costs 1000 tokens, two per week at most
+
+REST
+  when R stays below 1 for 200 cycles
+
+SIGNED
+  the owner of the house, December 27th 2026
