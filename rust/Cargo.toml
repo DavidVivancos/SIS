@@ -1,0 +1,13 @@
+[package]
+name = "sis"
+version = "1.0.0"
+edition = "2021"
+description = "Self Improving Software: the smallest complete implementation"
+license = "MIT"
+repository = "https://github.com/DavidVivancos/SIS"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
